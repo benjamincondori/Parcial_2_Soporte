@@ -1,0 +1,124 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>SegundoParcialSoporte_SA</Database>
+    <Server>localhost</Server>
+    <ConnectionString>Data Source=localhost;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>DoNotProcess</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>pfwbWWEsNz4TwC6qgibKmYECTcM=01/12/2025 10:39:04 a.m.01/12/2025 10:39:04 a.m.</TimeStamp>
+        <ID>
+          <String>ReclamoDWH</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>4QiFkGhUxW8ht/WWVyvc2sTAkK0=01/12/2025 10:42:11 a.m.01/12/2025 10:42:11 a.m.</TimeStamp>
+        <ID>
+          <String>Reclamo_DWH</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>Tk4unGx0T5MgL2XCDvWJj7rIjeM=01/12/2025 03:32:01 p.m.01/12/2025 03:32:01 p.m.</TimeStamp>
+        <ID>
+          <String>Deposito_DWH</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>iTe7xiltuQugjZLjpwQOhRs+C4I=01/12/2025 10:42:46 a.m.01/12/2025 10:42:33 a.m.</TimeStamp>
+        <ID>
+          <String>Dim Cliente</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>xW7vVmXccO/3Qo658rsZ9DZIiA0=01/12/2025 10:42:56 a.m.01/12/2025 10:42:33 a.m.</TimeStamp>
+        <ID>
+          <String>Dim Sucursal</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>PJdu3ap9m1HKlqa/el2Oqomu2M0=01/12/2025 10:43:06 a.m.01/12/2025 10:42:33 a.m.</TimeStamp>
+        <ID>
+          <String>Dim Tipo Reclamo</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>CbbFDmYB0j8RNwoxQ/zbhAuR0mk=01/12/2025 10:43:18 a.m.01/12/2025 10:42:33 a.m.</TimeStamp>
+        <ID>
+          <String>Dim Tiempo</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>46DrVaILiVs45EjlCsA+0/vCcYo=01/12/2025 08:47:31 p.m.01/12/2025 08:47:13 p.m.</TimeStamp>
+        <ID>
+          <String>Dim Cliente 1</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>YsQzgcS3VxI+6tNHozZa9cjiN4E=01/12/2025 08:47:42 p.m.01/12/2025 08:47:13 p.m.</TimeStamp>
+        <ID>
+          <String>Dim Moneda</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>ZaVchPizsbKCA/FuShUzId5SFTU=01/12/2025 08:47:51 p.m.01/12/2025 08:47:13 p.m.</TimeStamp>
+        <ID>
+          <String>Dim Canal</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>kW0inGIjbvKIcZaP7bPsHMpy9mQ=01/12/2025 08:48:03 p.m.01/12/2025 08:47:13 p.m.</TimeStamp>
+        <ID>
+          <String>Dim Tiempo 1</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>iRX1CylPE7C3J+6EPvRI8ic44os=01/12/2025 01:50:15 p.m.01/12/2025 10:42:33 a.m.Ri4roGv3BtnGOKLKVQ9wjp4qreY=01/12/2025 10:42:33 a.m.01/12/2025 10:42:33 a.m.</TimeStamp>
+        <ID>
+          <String>Reclamo_DWH</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>XUl/ewauMqZAgQLL4/QyMGDWQG0=01/12/2025 09:22:32 p.m.01/12/2025 08:47:12 p.m.IWI09/WuzDNXpmoMrkwfZAjL/34=01/12/2025 08:56:45 p.m.01/12/2025 08:47:13 p.m.</TimeStamp>
+        <ID>
+          <String>Deposito_DWH</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>Sal3rVYCZOjfHR6zEB1kt29K8R0=28/11/2025 07:19:18 p.m.28/11/2025 07:19:18 p.m.</TimeStamp>
+      <ID>
+        <String>SegundoParcialSoporte_SA</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2025-12-02T01:35:32.363333Z</LastDeployed>
+</DeploymentSnapshot>

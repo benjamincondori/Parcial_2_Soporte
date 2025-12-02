@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="localhost.DepositosDWH"
+  DTS:DTSID="{16E2971C-C4F3-485C-A884-986807102F5D}"
+  DTS:CreationName="ADO.NET:System.Data.SqlClient.SqlConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectionString="Data Source=localhost;Initial Catalog=DepositosDWH;Integrated Security=True;TrustServerCertificate=True;Application Name=SSIS-Segundo_Parcial_Soporte-{16E2971C-C4F3-485C-A884-986807102F5D}localhost.DepositosDWH;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
